@@ -24,6 +24,7 @@ Use it to let users pick a product by name before tracking it, or to look up ite
 - [Use cases](#use-cases)
 - [Why Waltrack?](#why-waltrack)
 - [FAQ](#faq)
+- [Official SDKs](#official-sdks)
 - [Related repositories](#related-repositories)
 - [Support](#support)
 
@@ -116,7 +117,7 @@ Example response from the API reference, abridged.
     {
       "item_id": "17835006350",
       "title": "Wireless Earbuds, Bluetooth 5.3, Noise Cancelling",
-      "image": "https://i5.walmartimages.com/seo/…jpeg",
+      "image": "https://i5.walmartimages.com/seo/AirPods-Pro-3.jpeg",
       "price": 79.99,
       "currency": "USD",
       "rating": 4.4,
@@ -194,6 +195,21 @@ It is the number at the end of a `walmart.com/ip/` link. You can also send the w
 
 Any language that can make an HTTP request. This README shows Python and TypeScript; the [`examples/`](examples) folder contains cURL, PHP, C#, Go, Java, Ruby and Node.js.
 
+## Official SDKs
+
+Use Waltrack from your own language with a typed client:
+
+| SDK | Package | Install |
+| --- | --- | --- |
+| Node.js | [`@waltrack/sdk`](https://www.npmjs.com/package/@waltrack/sdk) | `npm install @waltrack/sdk` |
+| Python | [`waltrack`](https://pypi.org/project/waltrack/) | `pip install waltrack` |
+| Go | [`waltrack-go`](https://pkg.go.dev/github.com/waltrack/waltrack-go) | `go get github.com/waltrack/waltrack-go` |
+| .NET | [`Waltrack`](https://www.nuget.org/packages/Waltrack) | `dotnet add package Waltrack` |
+| Ruby | [`waltrack`](https://rubygems.org/gems/waltrack) | `gem install waltrack` |
+| PHP | [`waltrack/sdk`](https://packagist.org/packages/waltrack/sdk) | `composer require waltrack/sdk` |
+| Java | [`waltrack-java`](https://github.com/waltrack/waltrack-java) | build from source, see its README |
+| CLI | [`@waltrack/cli`](https://www.npmjs.com/package/@waltrack/cli) | `npm install -g @waltrack/cli` |
+| MCP server | [`@waltrack/mcp`](https://www.npmjs.com/package/@waltrack/mcp) | `npx -y @waltrack/mcp` |
 
 ## Related repositories
 
