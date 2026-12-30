@@ -1,10 +1,10 @@
 <p align="center">
-  <a href="https://www.waltrack.dev"><img src="images/banner.png" alt="Walmart Search API by Waltrack" width="100%"></a>
+  <a href="https://www.waltrack.dev?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=walmart-search-api"><img src="images/banner.png" alt="Walmart Search API by Waltrack" width="100%"></a>
 </p>
 
 # Walmart Search API
 
-[![Get API key](https://img.shields.io/badge/Waltrack-Get%20an%20API%20key-111827)](https://www.waltrack.dev/signup) [![API docs](https://img.shields.io/badge/Docs-API%20reference-0EA5E9)](https://www.waltrack.dev/docs) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Get API key](https://img.shields.io/badge/Waltrack-Get%20an%20API%20key-111827)](https://www.waltrack.dev/signup?utm_source=github&utm_medium=referral&utm_campaign=walmart-search-api) [![API docs](https://img.shields.io/badge/Docs-API%20reference-0EA5E9)](https://www.waltrack.dev/docs?utm_source=github&utm_medium=referral&utm_campaign=walmart-search-api) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 The **Waltrack Walmart Search API** returns Walmart search results (sponsored included) so you can find the item ID of a product, with its title, image, price and rating.
 
@@ -30,7 +30,7 @@ Use it to let users pick a product by name before tracking it, or to look up ite
 
 ## How it works
 
-1. **[Create a Waltrack account](https://www.waltrack.dev/signup)** and copy your API key from [your account](https://www.waltrack.dev/app#api).
+1. **[Create a Waltrack account](https://www.waltrack.dev/signup?utm_source=github&utm_medium=referral&utm_campaign=walmart-search-api)** and copy your API key from [your account](https://www.waltrack.dev/app?utm_source=github&utm_medium=referral&utm_campaign=walmart-search-api#api).
 2. **Call `https://www.waltrack.dev/api/v1`** with the header `Authorization: Bearer YOUR_API_KEY`.
 3. **Use the result** in your app, or let Waltrack email you when a price moves.
 
@@ -44,7 +44,7 @@ pip install requests        # Python
 
 Walmart search results (sponsored included), to find the item ID of a product. Free, limited to 30 searches per hour.
 
-`GET https://www.waltrack.dev/api/v1/search` · **Free** · [API reference](https://www.waltrack.dev/docs)
+`GET https://www.waltrack.dev/api/v1/search` · **Free** · [API reference](https://www.waltrack.dev/docs?utm_source=github&utm_medium=referral&utm_campaign=walmart-search-api)
 
 ### Request parameters
 
@@ -173,11 +173,11 @@ Ready-to-run examples live in [`examples/`](examples); each reads your key from 
 
 ### How do I authenticate?
 
-[Create a Waltrack account](https://www.waltrack.dev/signup), copy your API key from [your account](https://www.waltrack.dev/app#api) and send it as `Authorization: Bearer YOUR_API_KEY` with every request to `https://www.waltrack.dev/api/v1`. Keys start with `wal_`.
+[Create a Waltrack account](https://www.waltrack.dev/signup?utm_source=github&utm_medium=referral&utm_campaign=walmart-search-api), copy your API key from [your account](https://www.waltrack.dev/app?utm_source=github&utm_medium=referral&utm_campaign=walmart-search-api#api) and send it as `Authorization: Bearer YOUR_API_KEY` with every request to `https://www.waltrack.dev/api/v1`. Keys start with `wal_`.
 
 ### How much does it cost?
 
-`GET /search`: Free. Waltrack is free for 50 products; a product checked daily uses about 30 credits a month and failed checks are refunded. See [Waltrack pricing](https://www.waltrack.dev/pricing).
+`GET /search`: Free. Waltrack is free for 50 products; a product checked daily uses about 30 credits a month and failed checks are refunded. See [Waltrack pricing](https://www.waltrack.dev/pricing?utm_source=github&utm_medium=referral&utm_campaign=walmart-search-api).
 
 ### Is it really free?
 
@@ -220,19 +220,19 @@ Use Waltrack from your own language with a typed client:
 
 ## Support
 
-- 📚 Read the [API reference](https://www.waltrack.dev/docs).
+- 📚 Read the [API reference](https://www.waltrack.dev/docs?utm_source=github&utm_medium=referral&utm_campaign=walmart-search-api).
 - ✉️ Write to [contact@waltrack.dev](mailto:contact@waltrack.dev).
-- 🔑 [Get your API key](https://www.waltrack.dev/signup).
+- 🔑 [Get your API key](https://www.waltrack.dev/signup?utm_source=github&utm_medium=referral&utm_campaign=walmart-search-api).
 
 ---
 
 <p align="center">
-  <a href="https://www.waltrack.dev">
+  <a href="https://www.waltrack.dev?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=walmart-search-api">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.svg">
       <img src="images/logo.svg" alt="Waltrack" height="28">
     </picture>
   </a>
   <br>
-  <sub>Built by <a href="https://www.waltrack.dev">Waltrack</a>. Examples are released under the MIT license.</sub>
+  <sub>Built by <a href="https://www.waltrack.dev?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=walmart-search-api">Waltrack</a>. Examples are released under the MIT license.</sub>
 </p>
